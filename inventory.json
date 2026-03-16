@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Espresso",
+        "price": 2.5,
+        "stock": 40
+    },
+    {
+        "id": 2,
+        "name": "Latte",
+        "price": 4.25,
+        "stock": 23
+    },
+    {
+        "id": 3,
+        "name": "Cold Brew",
+        "price": 3.75,
+        "stock": 40
+    },
+    {
+        "id": 4,
+        "name": "Mocha",
+        "price": 4.5,
+        "stock": 20
+    },
+    {
+        "id": 5,
+        "name": "Blueberry Muffin",
+        "price": 2.95,
+        "stock": 18
+    }
+]
